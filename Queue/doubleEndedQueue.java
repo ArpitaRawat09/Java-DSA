@@ -10,7 +10,7 @@ public class doubleEndedQueue {
         }
     }
 
-    static class Queue {
+    static class Queue {  //constructor
         Node front;
         Node rear;
         int size;

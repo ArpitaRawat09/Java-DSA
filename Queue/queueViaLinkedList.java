@@ -11,7 +11,7 @@ public class queueViaLinkedList{
         }
     }
 
-    static class Queue {
+    static class Queue { //constructor
         Node front;
         int size;
 
@@ -20,8 +20,9 @@ public class queueViaLinkedList{
             this.size = 0;
         }
 
-        public void enqueue(int val) {
+        public void enqueue(int val) { //insertAtLast
             Node newElem = new Node(val);
+
             if (this.front == null) {
                 this.front = newElem;
                 return;
@@ -33,7 +34,7 @@ public class queueViaLinkedList{
             temp.next = newElem;
         }
 
-        public void dequeue(){
+        public void dequeue(){ //deleteAtFirst
             if(this.front == null){
                 System.out.println("Queue is Empty....it's dequeue Operation");
                 return;
@@ -48,6 +49,7 @@ public class queueViaLinkedList{
                 return;
             }
             Node temp = this.front;
+             
             while (temp != null) {
                 System.out.print(temp.val + " ");
                 temp = temp.next;
