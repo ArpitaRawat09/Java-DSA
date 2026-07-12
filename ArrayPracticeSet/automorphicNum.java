@@ -2,6 +2,7 @@ package ArrayPracticeSet;
 
 public class automorphicNum {
     public static void main(String[] args) {
+        
         int num = 13;
         int sq = num * num;
         int tempNum = num;
