@@ -35,20 +35,26 @@
 //   .then((result) => console.log(result))
 //   .catch((error) => console.log(error));
 
-function getData() {
-  return new Promise((resolve, reject) => {
-    setTimeout(() => {
-      resolve("Data Recieved");
-    }, 2000);
-  });
-}
+// function getData() {
+//   return new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//       resolve("Data Recieved");
+//     }, 2000);
+//   });
+// }
 
-async function showData() {
-  try {
-    const result = await getData();
-    console.log(result);
-  } catch (error) {
-    console.log(error);
-  }
-}
-showData();
+// async function showData() {
+//   try {
+//     const result = await getData();
+//     console.log(result);
+//   } catch (error) {
+//     console.log(error);
+//   }
+// }
+// showData();
+
+
+const obj1 = {a: 1, b: { c: 2 } };
+const obj2 = { ...obj1};
+obj2.b.c = 5;
+console.log(obj1.b.c);
